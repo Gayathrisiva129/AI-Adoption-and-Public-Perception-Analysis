@@ -140,22 +140,59 @@ Decomposition Tree: To explore factors influencing AI adoption.
 Interactive slicers were also added to filter and explore the dashboard data.
 ### Dashboard Screenshots
 ![AI Adoption Dashboard - Page 1](Dashboard%20imags/Power%20BI%20-page1.PNG)
-![AI Adoption Dashboard - Page 2](Dashboard%20imags/Power%20BI%20-page2.PNG)\
+![AI Adoption Dashboard - Page 2](Dashboard%20imags/Power%20BI%20-page2.PNG)
 
-> **Tip:**
 
 ## 💡 Key Insights
 List your top 3–5 findings in bullet points.
 - **Insight 1:** Sales peaked in Q4, primarily driven by holiday promotions.
-- **Insight 2:** Customers aged 25-34 have the highest lifetime value.
+- **Insight 1:** The highest number of respondents reported never using AI, followed by those who use it once a month or less.
+- **Insight 2:** "Somewhat" was the most common response for AI usage in work-related tasks.
+- **Insight 3:** More respondents considered AI likely to improve productivity than those who had a negative opinion.
+- **Insight 4:** The most common response regarding AI and job opportunities was "Likely".
+- **Insight 5:** AI usage, awareness, and public perceptions varied across different survey categories.
 
 ## 🚀 Recommendations
-Translate your insights into actionable business advice.
-- "Increase marketing budget for the 25-34 demographic."
-- "Re-evaluate the pricing strategy for low-performing regions."
+"Conduct AI awareness campaigns to improve public understanding of Artificial Intelligence."
+"Introduce practical AI training programmes for students and employees."
+"Encourage organizations to adopt AI tools to improve workplace productivity."
+"Provide skill development programmes to prepare employees for AI-related changes."
+"Promote responsible AI usage to build public trust and confidence."
+
+## ⚠️ Limitations
+
+The analysis is based on survey responses and may not represent the views of the entire population.
+The findings depend on the accuracy and completeness of the available survey data.
+The dataset covers the 2024–2025 survey period, so AI adoption patterns may change over time.
+The analysis focuses on exploratory data analysis; no predictive model has been developed yet.
+
+## 🎯 Conclusion
+
+This project helped explore AI adoption and public perception across different countries and age groups. Through Python analysis and Power BI visualizations, key patterns in AI awareness, usage, public trust, productivity, and job impact were identified. The interactive dashboard provides a clear view of the findings and helps better understand how people perceive and use AI.
 
 ## ⚙️ How to Use
-Explain how someone else can run your project.
-- List dependencies (e.g., `pip install -r requirements.txt`).
-- Provide instructions for running the notebook or script.
+1. Clone or download this GitHub repository.
+2. Open the Python notebook in Google Colab.
+3. Install the required libraries:
+   !pip install pandas numpy matplotlib seaborn
+4. Upload the main dataset and additional features dataset to Google Colab.
+5. Run the notebook cells in sequence to perform data cleaning, preprocessing, and exploratory data analysis.
+6. Open the Power BI file to explore the interactive dashboard and visualizations.
+Requirements:
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI Desktop
+
+## 👩‍💻 Behind the Analysis
+Gayathri Siva
+Aspiring Data Analyst
+Skills: Python, SQL, Excel, Power BI
+GitHub: - [GitHub Profile](https://github.com/Gayathrisiva129)
+LinkedIn: -[LinkedIN](www.linkedin.com/in/gayathri-im-da)
+
+ 
 
