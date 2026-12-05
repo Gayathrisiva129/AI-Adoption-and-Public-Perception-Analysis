@@ -2,20 +2,21 @@
 *An analysis of AI awareness, usage patterns, public trust, and the impact of AI on employment and productivity.*
 
 ## 📖 Table of Contents
-- [Project Overview](#-project-overview)
+- [Project Overview](#-Project-overview)
 - [Objectives](#-Objectives)
 - [Dataset Information](#-Dataset-Information)
-- [Tools & Technologies](#-tools--technologies)
-- [Data Cleaning & Preparation](#-data-cleaning--preparation)
+- [Tools & Technologies](#-Tools--technologies)
+- [Data Cleaning & Preparation](#-Data-cleaning--preparation)
 - [Exploratory Data Analysis (EDA)](#-Exploratory-Data-Analysis-(EDA))
 - [Python EDA (Google Colab](#-Python-EDA-(Google-Colab))
 - [DAX (Power BI)](#-DAX-(Power-BI))
 - [Power BI Dashboard Overview](#-Power-BI-Dashboard_Overview)
-- [Key Insights](#-key-insights)
-- [Recommendations](#-recommendations)
+- [Key Insights](#-Key-insights)
+- [Recommendations](#-Recommendations)
 - [Limitations](#-Limitations)
 - [Conclusion](#-Conclusion)
-- [How to Use](#-how-to-use)
+- [How to Use](#-How-to-use)
+- [Behind the Analysis] (#-Behind-the-Analysis)
 
 ## 📊 Project Overview
 This project focuses on analysing AI Adoption and Public Perception across different countries and age groups using survey data. It explores how people are aware of and use Artificial Intelligence in their daily lives, education, and workplaces.
