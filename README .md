@@ -139,8 +139,8 @@ Pie Chart: To show the distribution of responses.
 Decomposition Tree: To explore factors influencing AI adoption.
 Interactive slicers were also added to filter and explore the dashboard data.
 ### Dashboard Screenshots
-![AI Adoption Dashboard - Page 1](Dashboard%20Imags/Power-BI-page1.png)
-![AI Adoption Dashboard - Page 2](Dashboard%20Imags/Power-BI-page2.png)
+![AI Adoption Dashboard - Page 1](Dashboard%20imags/Power%20BI%20-page1.PNG)
+![AI Adoption Dashboard - Page 2](Dashboard%20imags/Power%20BI%20-page2.PNG)\
 
 > **Tip:**
 
