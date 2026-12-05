@@ -16,7 +16,7 @@
 - [Limitations](#-Limitations)
 - [Conclusion](#-Conclusion)
 - [How to Use](#-How-to-use)
-- [Behind the Analysis] (#-Behind-the-Analysis)
+- [Behind the Analysis](#-Behind-the-Analysis)
 
 ## 📊 Project Overview
 This project focuses on analysing AI Adoption and Public Perception across different countries and age groups using survey data. It explores how people are aware of and use Artificial Intelligence in their daily lives, education, and workplaces.
