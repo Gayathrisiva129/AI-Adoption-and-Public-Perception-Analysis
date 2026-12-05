@@ -197,7 +197,7 @@ Skills: Python, SQL, Excel, Power BI
 
 GitHub: - [GitHub Profile](https://github.com/Gayathrisiva129)
 
-LinkedIn: - [LinkedIn](www.linkedin.com/in/gayathri-im-da)
+LinkedIn: - [LinkedIn Profile](https://www.linkedin.com/in/gayathri-im-da)
 
  
 
