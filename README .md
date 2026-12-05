@@ -61,7 +61,7 @@ How do people perceive the impact of AI on workplace productivity?
 Is there any relationship between AI awareness and usage frequency?
 How does AI adoption vary across gender, education, and employment groups?
 
-> **Tip:** Insert a screenshot of one key visualization here to catch the reader's eye.
+> **Tip:**[AI Adoption Dashboard](Dashboard images.png)
 
 ## 💡 Key Insights
 List your top 3–5 findings in bullet points.
