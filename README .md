@@ -190,10 +190,13 @@ Requirements:
 ## 👩‍💻 Behind the Analysis
 
 Gayathri Siva
+
 Aspiring Data Analyst
 
 Skills: Python, SQL, Excel, Power BI
+
 GitHub: - [GitHub Profile](https://github.com/Gayathrisiva129)
+
 LinkedIn: -[LinkedIN](www.linkedin.com/in/gayathri-im-da)
 
  
