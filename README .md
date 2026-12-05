@@ -23,7 +23,7 @@ This project focuses on analysing AI Adoption and Public Perception across diffe
 The analysis aims to understand public awareness, trust in AI, usage patterns, and people's opinions about the impact of AI on job opportunities and productivity. Python was used for data cleaning and exploratory data analysis, while Power BI was used to create an interactive dashboard to present the findings and key insights.
 
 
-##🎯 Objectives
+## 🎯 Objectives
 
 The main objectives of this project are:
 To analyse AI adoption across different countries and age groups.
@@ -69,7 +69,7 @@ Survey Duration Handling: Checked the survey duration column, validated its data
 Feature Transformation: Converted selected categorical responses into numerical scores to support analysis.
 Data Validation: Checked missing values, duplicates, and data consistency after preprocessing.
 
-##🤖 AI Adoption Definition
+## 🤖 AI Adoption Definition
 
 AI adoption refers to the use of Artificial Intelligence by individuals in their daily lives, education, and workplaces.
 AI User: A respondent who uses AI tools or applications.
@@ -93,7 +93,7 @@ How do people perceive the impact of AI on workplace productivity?
 Is there any relationship between AI awareness and usage frequency?
 How does AI adoption vary across gender, education, and employment groups?
 
-##🐍 Python EDA (Google Colab)
+## 🐍 Python EDA (Google Colab)
 
 Python was used in Google Colab to clean, process, and analyse the dataset. 
 Various visualizations were created to explore AI adoption patterns and public perceptions.
@@ -121,7 +121,7 @@ AI Education Users
 These measures help summarize the survey data and present key information through interactive dashboard cards and visualizations.
 
 
-##📊 Power BI Dashboard Overview
+## 📊 Power BI Dashboard Overview
 
 An interactive dashboard was developed using Power BI to explore AI adoption and public perception across different countries and demographic groups.
 The dashboard includes the following visualizations:
@@ -139,8 +139,8 @@ Pie Chart: To show the distribution of responses.
 Decomposition Tree: To explore factors influencing AI adoption.
 Interactive slicers were also added to filter and explore the dashboard data.
 ### Dashboard Screenshots
-![AI Adoption Dashboard](Dashboard%20imags/Power-BI-page1d.png)
-![AI Usage Analysis](Dashboard%20imags/Poer-BI-page2.png)
+![AI-Adoption-and-Public-Perception-Analysis](Dashboard%20imags/Power-BI-page1d.png)
+![AI-Adoption-and-Public-Perception-Analysis](Dashboard%20imags/Power-BI-page2.png)
 
 > **Tip:**
 
