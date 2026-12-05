@@ -7,6 +7,7 @@
 - [Dataset Information](#-Dataset-Information)
 - [Tools & Technologies](#-tools--technologies)
 - [Data Cleaning & Preparation](#-data-cleaning--preparation)
+- [Exploratory Data Analysis (EDA)](#-Exploratory-Data-Analysis-(EDA))
 - [Python EDA (Google Colab](#-Python-EDA-(Google-Colab))
 - [DAX (Power BI)](#-DAX-(Power-BI))
 - [Power BI Dashboard Overview](#-Power-BI-Dashboard_Overview)
@@ -21,12 +22,32 @@ This project focuses on analysing AI Adoption and Public Perception across diffe
 
 The analysis aims to understand public awareness, trust in AI, usage patterns, and people's opinions about the impact of AI on job opportunities and productivity. Python was used for data cleaning and exploratory data analysis, while Power BI was used to create an interactive dashboard to present the findings and key insights.
 
-## 🗂️ Data Source
-The dataset was obtained from the United Nations Development Programme (UNDP) AI Survey (2024–2025). It contains 21,214 survey responses collected from people across different countries.
 
-The dataset includes key attributes such as Country, Age Group, Gender, Education, Employment, AI Knowledge, AI Usage Frequency, Public Trust, AI Confidence, AI Applications, Productivity Impact, and Job Impact.
+##🎯 Objectives
 
-Additional features related to survey duration, age, and AI usage in social media, work, and education were also included for further analysis.
+The main objectives of this project are:
+To analyse AI adoption across different countries and age groups.
+To understand people's awareness and usage of Artificial Intelligence.
+To examine public trust and confidence in AI.
+To identify how AI is used in social media, education, and workplaces.
+To analyse public opinions about AI's impact on productivity and job opportunities.
+To present meaningful insights through Python visualizations and an interactive Power BI dashboard.
+
+## 📁 Dataset Information
+
+The dataset used in this project was collected from the United Nations Development Programme (UNDP) AI Survey (2024–2025).
+Total Records: 21,214 survey responses
+Data Type: Survey Data
+Coverage: Multiple countries
+Main Dataset: AI adoption and public perception responses
+Additional Dataset: Survey duration, age, and AI usage in social media, work, and education
+Key Features:
+Country and Age Group
+Gender, Education, and Employment
+AI Knowledge and Usage Frequency
+Public Trust and AI Confidence
+AI Usage in Social Media, Work, and Education
+Productivity Impact and Job Impact
 
 ## 🛠️ Tools & Technologies
 - **Programming Language:** Python
@@ -48,6 +69,17 @@ Survey Duration Handling: Checked the survey duration column, validated its data
 Feature Transformation: Converted selected categorical responses into numerical scores to support analysis.
 Data Validation: Checked missing values, duplicates, and data consistency after preprocessing.
 
+##🤖 AI Adoption Definition
+
+AI adoption refers to the use of Artificial Intelligence by individuals in their daily lives, education, and workplaces.
+AI User: A respondent who uses AI tools or applications.
+AI Non-User: A respondent who does not currently use AI.
+AI Awareness: The respondent's level of knowledge about Artificial Intelligence.
+AI Usage Frequency: How often respondents use AI applications.
+AI Work Usage: The use of AI tools for work-related tasks.
+AI Education Usage: The use of AI tools for educational purposes.
+
+
 ## 🔍 Exploratory Data Analysis (EDA)
 The following key questions were explored during the analysis:
 Which countries show higher levels of AI adoption?
@@ -61,7 +93,56 @@ How do people perceive the impact of AI on workplace productivity?
 Is there any relationship between AI awareness and usage frequency?
 How does AI adoption vary across gender, education, and employment groups?
 
-> **Tip:**[AI Adoption Dashboard](Dashboard images.png)
+##🐍 Python EDA (Google Colab)
+
+Python was used in Google Colab to clean, process, and analyse the dataset. 
+Various visualizations were created to explore AI adoption patterns and public perceptions.
+
+The following libraries were used:
+Pandas: Data manipulation and analysis.
+NumPy: Numerical operations.
+Matplotlib: Creating charts and visualizations.
+Seaborn: Statistical data visualization.
+Different charts were created to understand patterns across countries, 
+age groups, AI usage, public trust, productivity, and job impact.
+
+
+## 📊 DAX (Power BI)
+
+DAX (Data Analysis Expressions) was used in Power BI to create measures for analysing AI adoption and survey responses.
+
+The following measures were created:
+Total Respondents
+Total Countries
+Average Age
+Social Media AI Users
+AI Work Users
+AI Education Users
+These measures help summarize the survey data and present key information through interactive dashboard cards and visualizations.
+
+
+##📊 Power BI Dashboard Overview
+
+An interactive dashboard was developed using Power BI to explore AI adoption and public perception across different countries and demographic groups.
+The dashboard includes the following visualizations:
+Donut Chart: To show AI usage frequency.
+Bar Chart: To compare AI adoption across different categories.
+Clustered Column Chart: To compare AI usage across groups.
+Stacked Column Chart: To display AI usage patterns across categories.
+Line Chart: To explore trends and patterns in the survey data.
+Area Chart: To compare AI usage across different groups.
+Treemap: To present category-wise data distribution.
+Funnel Chart: To show data distribution across different stages.
+Ribbon Chart: To compare category rankings.
+Waterfall Chart: To display changes across categories.
+Pie Chart: To show the distribution of responses.
+Decomposition Tree: To explore factors influencing AI adoption.
+Interactive slicers were also added to filter and explore the dashboard data.
+### Dashboard Screenshots
+![AI Adoption Dashboard](Dashboard%20imags/Power-BI-page1d.png)
+![AI Usage Analysis](Dashboard%20imags/Poer-BI-page2.png)
+
+> **Tip:**
 
 ## 💡 Key Insights
 List your top 3–5 findings in bullet points.
